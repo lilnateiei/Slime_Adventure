@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kawjao_222\\My Game\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E64E2042-690B-E8F2-39CE-F0889F6B26CA}|Assembly-CSharp.csproj|C:\\Users\\kawjao_222\\My Game\\assets\\script\\playercontoller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E64E2042-690B-E8F2-39CE-F0889F6B26CA}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\playercontoller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E64E2042-690B-E8F2-39CE-F0889F6B26CA}|Assembly-CSharp.csproj|c:\\users\\kawjao_222\\my game\\assets\\script\\enemy_run.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E64E2042-690B-E8F2-39CE-F0889F6B26CA}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\enemy_run.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E64E2042-690B-E8F2-39CE-F0889F6B26CA}|Assembly-CSharp.csproj|C:\\Users\\kawjao_222\\My Game\\assets\\script\\load_scene_level.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E64E2042-690B-E8F2-39CE-F0889F6B26CA}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\load_scene_level.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "enemy_run.cs",
+              "DocumentMoniker": "C:\\Users\\kawjao_222\\My Game\\Assets\\Script\\enemy_run.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\enemy_run.cs",
+              "ToolTip": "C:\\Users\\kawjao_222\\My Game\\Assets\\Script\\enemy_run.cs",
+              "RelativeToolTip": "Assets\\Script\\enemy_run.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA1wB4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T14:27:14.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Load_Scene_Level.cs",
+              "DocumentMoniker": "C:\\Users\\kawjao_222\\My Game\\Assets\\Script\\Load_Scene_Level.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Load_Scene_Level.cs",
+              "ToolTip": "C:\\Users\\kawjao_222\\My Game\\Assets\\Script\\Load_Scene_Level.cs",
+              "RelativeToolTip": "Assets\\Script\\Load_Scene_Level.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T04:49:28.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlayerContoller.cs",
+              "DocumentMoniker": "C:\\Users\\kawjao_222\\My Game\\Assets\\Script\\PlayerContoller.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PlayerContoller.cs",
+              "ToolTip": "C:\\Users\\kawjao_222\\My Game\\Assets\\Script\\PlayerContoller.cs*",
+              "RelativeToolTip": "Assets\\Script\\PlayerContoller.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T10:21:08.798Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
